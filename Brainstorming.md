@@ -1,0 +1,3 @@
+- Create a group called `delayed-admin` and add anyone in that group to run `admin-helper` as root (in the sudoers file).
+- Create an install/uninstall scripts.
+- Have a mechanism to change the delay (via a config file?)
