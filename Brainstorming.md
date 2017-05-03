@@ -1,3 +1,3 @@
-- Create a group called `delayed-admin` and add anyone in that group to run `admin-helper` as root (in the sudoers file). Or perhaps create a group called delayed admin and just allow anyone in `delayed-admin` to run `sudo at next hour` (http://stackoverflow.com/questions/6370208/running-delayed-command-with-sudo)
+- Create a group called `delayed-admin` and add anyone in that group to run `admin-helper` as root (in the sudoers file). Or perhaps create a group called `delayed admin` and just allow anyone in `delayed-admin` to run `sudo at next hour` (http://stackoverflow.com/questions/6370208/running-delayed-command-with-sudo)
 - Create an install/uninstall scripts.
 - Have a mechanism to change the delay (via a config file?)
