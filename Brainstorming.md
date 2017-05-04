@@ -1,3 +1,4 @@
+## Better implementation ##
 This seems to be a better and simpler implementation.
 
 - Create a group called `delayed-admin` and add sudoers entry allowing `delayed-admin` group to run `/usr/sbin/delayed` as root.
