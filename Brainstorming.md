@@ -1,5 +1,5 @@
 ## Better implementation ##
-In search of a better implementation, I asked [a question](https://codereview.stackexchange.com/q/162129/137640) on [codereview](https://codereview.stackexchange).
+In search of a better implementation, I asked [a question](https://codereview.stackexchange.com/q/162129/137640) on codereview.
 
 This seems to be a better and simpler implementation.
 
