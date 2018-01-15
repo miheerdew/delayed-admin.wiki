@@ -11,7 +11,7 @@ These are classification of domain names in categories. They are useful if you w
 
 * [Steven Black/hosts](https://github.com/StevenBlack/hosts)
 * [Blacklists UT](http://dsi.ut-capitole.fr/blacklists/index_en.php)
-* [URL Blacklists] (http://urlblacklist.com/?sec=download)
+* [URL Blacklists](http://urlblacklist.com/?sec=download)
 
 # Web content filters 
 
