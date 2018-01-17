@@ -1,4 +1,7 @@
-These tools can be setup so that they cannot be undone by regular users.
+These tools can be setup so that they cannot be undone by (non-admin) users.
+
+# Control Log-in times
+* [timkpr](https://www.fossmint.com/timekpr-revived-parental-control-app-for-linux/)
 
 # Web Content blocking 
 
@@ -11,7 +14,6 @@ These are classification of domain names in categories. They are useful if you w
 
 * [Steven Black/hosts](https://github.com/StevenBlack/hosts)
 * [Blacklists UT](http://dsi.ut-capitole.fr/blacklists/index_en.php)
-* [URL Blacklists](http://urlblacklist.com/?sec=download)
 
 # Web content filters 
 
