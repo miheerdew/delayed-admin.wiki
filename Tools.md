@@ -7,6 +7,7 @@ These tools can be setup so that they cannot be undone by (non-admin) users.
 
 * [Open DNS Family Shield](https://www.opendns.com/setupguide/?url=familyshield)
 * [Self Control](https://github.com/SelfControlApp/selfcontrol)
+* [get-shit-done](https://github.com/viccherubini/get-shit-done)
 * Modifying /etc/hosts file [for example here](https://github.com/StevenBlack/hosts)
 
 ### List of domain names
